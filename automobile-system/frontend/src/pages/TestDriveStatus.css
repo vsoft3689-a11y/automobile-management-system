@@ -1,0 +1,86 @@
+.requests-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.request-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.request-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.request-header h3 {
+  color: #333;
+  font-size: 24px;
+}
+
+.status-badge {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.status-pending {
+  background: #ffc107;
+  color: #000;
+}
+
+.status-approved {
+  background: #17a2b8;
+  color: white;
+}
+
+.status-payment {
+  background: #28a745;
+  color: white;
+}
+
+.status-accepted {
+  background: #007bff;
+  color: white;
+}
+
+.status-rejected {
+  background: #dc3545;
+  color: white;
+}
+
+.request-details {
+  margin: 20px 0;
+}
+
+.request-details p {
+  margin: 10px 0;
+  color: #666;
+  font-size: 16px;
+}
+
+.request-actions {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.info-text {
+  color: #666;
+  font-style: italic;
+}
+
+.info-text.success {
+  color: #28a745;
+  font-weight: 600;
+}
+

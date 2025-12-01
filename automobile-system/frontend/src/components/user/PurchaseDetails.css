@@ -1,0 +1,164 @@
+.purchase-details {
+  margin-top: 20px;
+}
+
+.details-header {
+  margin-bottom: 30px;
+}
+
+.details-header h2 {
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  margin-bottom: 10px;
+}
+
+.details-header p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 16px;
+}
+
+.purchases-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.purchase-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  border-left: 4px solid #667eea;
+}
+
+.purchase-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.purchase-header h3 {
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.purchase-meta {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+.status-badge {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-pending {
+  background: #ffc107;
+  color: #000;
+}
+
+.status-approved {
+  background: #28a745;
+  color: white;
+}
+
+.status-rejected {
+  background: #dc3545;
+  color: white;
+}
+
+.purchase-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.info-section {
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+.info-section h4 {
+  color: #667eea;
+  margin-bottom: 15px;
+  font-size: 18px;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 8px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.info-grid div {
+  color: #333;
+  font-size: 15px;
+}
+
+.info-grid strong {
+  color: #555;
+  margin-right: 8px;
+}
+
+.admin-reply-section {
+  background: #e8f5e9;
+  border-left: 4px solid #28a745;
+}
+
+.admin-reply-box {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #c8e6c9;
+}
+
+.admin-reply-box p {
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  white-space: pre-wrap;
+}
+
+.reply-date {
+  color: #666;
+  font-size: 12px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.waiting-message {
+  text-align: center;
+  padding: 20px;
+  background: #fff3cd;
+  border-radius: 8px;
+  border: 1px solid #ffc107;
+}
+
+.waiting-message p {
+  color: #856404;
+  font-size: 16px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .purchase-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
